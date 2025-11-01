@@ -341,6 +341,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Built with 💪 by [5quidL0rd](https://github.com/5quidL0rd)**
-
 *"Stay hard, stay focused, and dominate your goals!"* - FocusMind AI Coach
