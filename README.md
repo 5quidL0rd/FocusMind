@@ -4,6 +4,8 @@ A comprehensive web application that combines the **Pomodoro Technique** with **
 
 ![FocusMind Banner](https://img.shields.io/badge/FocusMind-AI%20Study%20Coach-blue?style=for-the-badge&logo=brain&logoColor=white)
 
+Hackathon Video for AI Days (GatorHacks): https://www.hackathonparty.com/hackathons/26/projects/329
+
 ## 🚀 Features
 
 ### 📹 **AI-Powered Face Tracking** *(NEW!)*
